@@ -7,7 +7,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/Shweta311204/MyWebpracApp.git'
+                git branch: 'master', url: 'https://github.com/Shweta311204/MyWebprac.git'
             }
         }
 
